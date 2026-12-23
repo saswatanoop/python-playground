@@ -12,10 +12,10 @@
 
 | Area                          | Strong signal                                                                  |
 | ----------------------------- | ------------------------------------------------------------------------------ |
+| Communication                 | Always the king: clear narrative, adjusts when probed; think out loud          |
 | Problem analysis              | Understand the problem first with a few questions, don't jump to code directly |
 | Class design and code quality | Use principles, OOP concepts and design patterns                               |
 | Extensibility                 | Absorbs the follow-up requirement                                              |
-| Communication                 | Always the king: clear narrative, adjusts when probed; think out loud          |
 
 ---
 
